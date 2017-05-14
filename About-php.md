@@ -1,4 +1,4 @@
-addattendacne.php
+addattendacne.php# 
 
 Update attendance information
 Input= semeter,courseid,id,week,day,time,state
