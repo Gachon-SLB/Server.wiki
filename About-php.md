@@ -1,4 +1,4 @@
-addattendacne.php# 
+## addattendacne.php# 
 
 Update attendance information
 Input= semeter,courseid,id,week,day,time,state
@@ -90,13 +90,13 @@ Receive information about the class on whether you are taking classes in the bui
 Input=  time, student number, building
 Output= yes or no
 
-update.php
+# update.php
 
 Modify the beacon information
 Input= student number, time
 Output= none
 
-update_location.php
+# update_location.php
 
 Stores the ID information of the beacon to be modified
 Input= student number, beacon id
