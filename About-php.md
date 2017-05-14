@@ -17,7 +17,9 @@ Output=success or fail
 # attendancestate.php
 
 See attendance information
-Input= courseid,title,week,time,dat,attendance_state
+
+Input= courseid,title,week,time,date,attendance_state
+
 Output= success or fail
 
 # findclassnum.php
