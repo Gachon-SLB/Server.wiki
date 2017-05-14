@@ -1,6 +1,7 @@
-Using AWS in RDS and EC2 (ubuntu)
+Using AWS  
+RDS (mysql) and EC2 (ubuntu)
 
-php location = /var/www/html
+php location = /var/www/html/
  
 addattendacne.php
 
