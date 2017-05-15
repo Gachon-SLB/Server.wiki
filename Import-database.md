@@ -1,1 +1,1 @@
-(https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg)
+[https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg]
