@@ -1,3 +1,5 @@
+[Image](https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg)
+
 # addattendacne.php
 
 Update attendance information
