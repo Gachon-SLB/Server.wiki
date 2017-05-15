@@ -1,7 +1,7 @@
-php file location 
-
+# php file location 
+First connect EC2
 <img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg">
-connect EC2 
+Input php file in var/www/html  
 <img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/php.PNG">
 
 
