@@ -1,6 +1,8 @@
 php file location 
 
 <img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg">
+connect EC2 
+<img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/php.PNG">
 
 
 # addattendacne.php
