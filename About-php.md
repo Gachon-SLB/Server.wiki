@@ -1,3 +1,5 @@
+php file location 
+
 <img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/master/filezilla.jpg">
 
 
